@@ -1,0 +1,76 @@
+{
+    "Tercero": {
+        "c": [
+            {
+                "nombre": "Maria lopez",
+                "edad": 13,
+                "examenes": [
+                    15,
+                    18,
+                    "None"
+                ],
+                "nota_final": "None"
+            },
+            {
+                "nombre": "sad",
+                "edad": "45",
+                "examenes": [
+                    "5",
+                    "5",
+                    "1"
+                ],
+                "nota Final": 3.6666666666666665
+            },
+            {
+                "nombre": "sda",
+                "edad": "45",
+                "examenes": [
+                    "5",
+                    "5",
+                    "None"
+                ],
+                "nota Final": "none"
+            },
+            {
+                "nombre": "sad",
+                "edad": "45",
+                "examenes": [
+                    "5",
+                    "5",
+                    "1"
+                ],
+                "nota Final": 3.6666666666666665
+            },
+            {
+                "nombre": "crstian",
+                "edad": "25",
+                "examenes": [
+                    "1",
+                    "5",
+                    "05"
+                ],
+                "nota Final": 3.6666666666666665
+            }
+        ]
+    },
+    "Segundo": {
+        "a": []
+    },
+    "Quinto": {
+        "a": []
+    },
+    "Sexto": {
+        "t": [
+            {
+                "nombre": "sa",
+                "edad": "sd",
+                "examenes": [
+                    "5",
+                    "5",
+                    "None"
+                ],
+                "nota Final": "none"
+            }
+        ]
+    }
+}
